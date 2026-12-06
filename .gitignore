@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+*.knbak
+Accounts*.txt
+Accounts*.csv
+Accounts*.zip
+*accounts*.txt
+*accounts*.csv
+*accounts*.zip
+.vscode/
+.DS_Store
+
